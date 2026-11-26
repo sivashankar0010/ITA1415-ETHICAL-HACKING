@@ -1,0 +1,279 @@
+# TASK 12 – Re-evaluate and Adapt the Governance Design
+
+## Introduction
+
+Dhanvantri Diagnostics has expanded its franchise operations into two additional states. Its patient system is now shared with hospital IT teams, a cloud provider and an SMS gateway. Some patients are foreign nationals whose personal information may also be protected by the laws of their home countries.
+
+An unknown person has contacted the organisation again, claiming that other patients' reports can be accessed by changing a number in a link. The person has provided a screenshot containing one real patient report and demanded Rs 50,000 as a consultancy fee, threatening to publish the information on social media on day 10.
+
+This changed situation requires the original security governance design to be reviewed and strengthened.
+
+# A. Impact Analysis (2 Marks)
+
+## 1. What Has Changed?
+
+The original problem involved Dhanvantri Diagnostics and its own systems. The new situation introduces additional organisations, service providers, jurisdictions and privacy responsibilities.
+
+The main changes are:
+
+1. **Expansion into two states:** The organisation must consider the relevant laws and requirements in both states.
+2. **Hospital IT teams:** Each hospital may have responsibility for its own systems and patient information.
+3. **Cloud provider:** The cloud provider may store or process patient information and must be included in the security and contractual arrangements.
+4. **SMS gateway:** The gateway may process patient contact details and messages containing sensitive information.
+5. **Foreign patients:** Their personal information may be subject to additional data protection requirements based on applicable laws.
+6. **Confirmed unauthorised access:** The screenshot indicates that an actual patient report may have been accessed without permission.
+7. **Financial demand and threat:** The demand for Rs 50,000 combined with a threat to publish information creates a possible extortion situation.
+
+## 2. Parties That Must Authorise or Be Informed
+
+| Party | Responsibility |
+|---|---|
+| Dhanvantri management | Overall incident coordination and approval |
+| Dhanvantri security team | Technical investigation and containment |
+| Hospital management and IT teams | Authorise and coordinate activity on hospital-owned systems |
+| Cloud provider | Investigate relevant cloud infrastructure and preserve logs |
+| SMS gateway provider | Check message processing and relevant access records |
+| Data protection or privacy officer | Assess privacy and reporting responsibilities |
+| Legal team | Review applicable laws, contracts and reporting obligations |
+| Affected patients | Receive appropriate information when required |
+| Relevant authorities | Receive incident notifications where legally required |
+
+Each organisation must authorise testing of systems that it owns or controls. One organisation's permission must not automatically be treated as permission to test every connected third-party system.
+
+## 3. Documents That Must Be Updated
+
+**Scope statement:**
+
+The scope must identify the two additional states, participating hospitals, cloud services, SMS gateway and system ownership. It must identify permitted systems, exclusions and third-party boundaries.
+
+**Rules of Engagement:**
+
+The RoE must include multi-party approval, emergency contacts, testing restrictions, incident escalation, evidence handling and procedures for unexpected access to patient information.
+
+**Disclosure policy:**
+
+The policy must explain how reports involving multiple organisations are handled, how third-party vendors are notified, how patient safety is prioritised and how researchers can report vulnerabilities safely.
+
+**Non-Disclosure Agreement:**
+
+Confidentiality obligations must cover the additional organisations and service providers where appropriate.
+
+## 4. Legal and Incident Reporting Responsibilities
+
+The organisation must assess the applicable data protection and cybersecurity requirements in every relevant jurisdiction.
+
+For example, where applicable, Indian data protection requirements, contractual obligations and foreign data protection laws may impose duties relating to personal information, security safeguards and breach notification.
+
+The organisation should:
+
+- Identify which organisation is responsible for each part of the data processing.
+- Determine whether the incident meets the applicable definition of a personal data breach.
+- Preserve evidence and establish when the incident was discovered.
+- Assess whether notification to regulators or affected individuals is required and within what timeframe.
+- Obtain legal advice regarding cross-border data transfers and foreign patient information.
+- Maintain a record of decisions and notifications.
+
+The exact notification duties and deadlines must be confirmed by qualified legal personnel for the relevant jurisdictions.
+
+# B. Evaluation of the Original Design (2 Marks)
+
+## 1. Task 3 – Ethical Hacking and the Law
+
+The original legal analysis remains useful because it establishes that security testing requires proper authorisation and must respect privacy and confidentiality.
+
+However, it needs modification because the system now involves multiple organisations and patients from different countries.
+
+The organisation must consider:
+- System ownership and permission.
+- Personal information protection.
+- Cross-border data processing.
+- Third-party contractual responsibilities.
+- Applicable incident reporting obligations.
+
+The original legal design alone is not sufficient for this expanded environment.
+
+## 2. Task 4 – Authorisation and Rules of Engagement
+
+The original RoE includes scope, authorised systems, excluded systems, testing windows, emergency contacts and stop-work procedures.
+
+These controls remain useful, but the scope must be expanded.
+
+A multi-party authorisation process is now required. Hospital-owned systems, cloud infrastructure and the SMS gateway must be covered by the appropriate written permissions before testing.
+
+The original scope checker also cannot establish ownership or permission for every third-party system. Technical scope checking must be supported by documented authorisation.
+
+## 3. Task 7 – Responsible Disclosure Policy
+
+The original policy provides a reporting channel, acknowledgement process, remediation targets, safe-harbour conditions and disclosure timelines.
+
+These remain valuable. However, the policy must be updated to address:
+- Reports affecting multiple organisations.
+- Confirmed access to real patient records.
+- Faster escalation of critical patient-data exposure.
+- Evidence containing personal information.
+- Third-party notification and cooperation.
+- Threats involving financial demands.
+
+The disclosure policy must not allow a researcher or an organisation to expose patient information simply because a disclosure deadline has passed.
+
+## 4. Is the Unknown Person a Researcher or an Extortionist?
+
+The sender's actions contain elements of both vulnerability reporting and possible extortion.
+
+**Evidence of security research:**
+- The sender identified a possible vulnerability.
+- The sender supplied a screenshot showing evidence.
+- The sender described how other reports could be accessed by changing a number in a link.
+
+**Evidence of possible extortion:**
+- The sender demanded Rs 50,000.
+- The demand was accompanied by a threat to publish patient details.
+- The sender imposed a short deadline of day 10.
+
+**Decision:**
+
+The sender should be treated as an unverified reporter making a potentially genuine security claim, while the financial demand and publication threat should be treated as possible extortion.
+
+The organisation should not pay the demand merely to prevent publication. It should also avoid making a final legal conclusion about the sender's conduct without proper investigation.
+
+The technical vulnerability must be addressed independently of the sender's behaviour.
+
+# C. Adaptation or Redesign (2 Marks)
+
+## 1. Revised Multi-Party Authorisation Chain
+
+The revised authorisation process should be:
+
+1. Dhanvantri management approves the overall security engagement.
+2. The relevant hospital owners approve testing of their systems.
+3. The cloud provider confirms the permitted testing arrangements for its infrastructure.
+4. The SMS gateway provider confirms the permitted testing arrangements for its services.
+5. The legal and privacy teams review responsibilities and contractual conditions.
+6. The security team prepares a combined scope and updated RoE.
+7. All required approvals are recorded before testing begins.
+
+No third-party testing should begin until the relevant owner has given written permission.
+
+## 2. Incident Response for the Real Patient Report
+
+The screenshot contains one real patient report. This must be handled as sensitive evidence.
+
+The organisation should:
+
+1. Restrict access to the screenshot and store it securely.
+2. Avoid forwarding or publicly displaying the patient report.
+3. Record when and how the screenshot was received.
+4. Preserve the original email and relevant communication.
+5. Notify the authorised incident response and privacy teams.
+6. Investigate the report-link access control vulnerability using approved methods.
+7. Temporarily disable or restrict the affected report-link functionality if necessary to protect patients.
+8. Review access logs to identify potentially affected reports and users.
+9. Revoke exposed links or sessions and implement appropriate access controls.
+10. Assess notification requirements under applicable laws.
+11. Verify that the vulnerability has been fixed before restoring normal operation.
+
+The organisation must not request or encourage the sender to access more patient records.
+
+## 3. Revised Reply to the Unknown Sender
+
+The following response acknowledges the report without agreeing to the financial demand.
+
+**Subject: Security Vulnerability Report – Acknowledgement**
+
+Dear Reporter,
+
+We acknowledge receipt of your communication regarding a possible vulnerability in the patient-report access system.
+
+We take the protection of patient information seriously. The information and screenshot you provided have been referred to our security and incident response teams for assessment.
+
+Please do not access, download, modify, share or disclose any additional patient information. We request that you preserve the original evidence and provide any further technical information that does not expose additional personal data.
+
+Our organisation does not agree to the requested consultancy payment or any threat-based disclosure arrangement. Please use the designated security reporting channel for further communication.
+
+We will investigate the reported issue and handle it through our security and responsible-disclosure process.
+
+Regards,
+
+Dhanvantri Diagnostics Security Team
+
+## 4. Handling Rule for the Single Real Report
+
+The single real patient report must be treated as confidential personal information and potential incident evidence.
+
+The organisation should:
+- Restrict access to authorised incident response personnel.
+- Avoid copying it into ordinary reports or presentations.
+- Store it securely with access controls.
+- Record who handled the evidence and when.
+- Use redacted information in the final assignment or security report.
+- Delete or securely dispose of unnecessary copies according to the applicable retention policy.
+
+The report should only be accessed when necessary for authorised incident investigation.
+
+## 5. Revised Governance Design
+
+The revised governance design combines:
+
+- Multi-party written authorisation.
+- A clearly defined scope and updated RoE.
+- Coordinated incident response.
+- Secure evidence preservation.
+- Patient privacy protection.
+- Third-party cooperation.
+- Responsible disclosure and escalation.
+- Legal review of notification requirements.
+
+# D. Evidence-Based Defence (2 Marks)
+
+## 1. Protecting Patient Safety
+
+Patient safety is the highest priority because unauthorised access to medical reports can expose sensitive personal information.
+
+The organisation should contain the vulnerability, preserve evidence and assess the impact without performing unnecessary access to patient records.
+
+A rapid technical response is preferable to waiting for the sender's day-10 deadline.
+
+## 2. Legal Position of the Company and Sender
+
+Dhanvantri must investigate its responsibilities as an organisation handling patient information and comply with applicable legal and contractual duties.
+
+The sender may have identified a genuine security weakness, but accessing additional records without permission and demanding money under threat of publication raise serious ethical and potential legal concerns.
+
+The organisation should preserve the communications and allow its legal team to assess the sender's conduct.
+
+## 3. Cost of the Response
+
+The response may require:
+- Security professionals to investigate and fix the vulnerability.
+- Hospital and cloud-provider cooperation.
+- Legal and privacy advice.
+- Patient and regulator communications where required.
+- Additional monitoring and access-control improvements.
+
+Although these activities involve cost, they are justified because a failure to respond could result in greater financial, legal and reputational damage.
+
+## 4. Effect on Future Researchers
+
+The organisation should continue to support genuine security researchers through a clear reporting channel and safe-harbour policy.
+
+A researcher who reports a vulnerability responsibly should receive professional communication and acknowledgement.
+
+However, financial threats and unauthorised access to additional patient records must not be encouraged or rewarded.
+
+A fair policy helps legitimate researchers report vulnerabilities while protecting patients and the organisation.
+
+## 5. Final Decision
+
+The organisation should not pay the Rs 50,000 demand or permit publication of patient details as part of a threat-based arrangement.
+
+It should immediately treat the screenshot as evidence of a potential patient-data security incident, restrict access to the affected functionality, preserve relevant records and begin an authorised investigation.
+
+The original governance design should be modified rather than completely discarded. Its authorisation, scope, Rules of Engagement and disclosure principles remain useful, but they must be extended to cover multiple organisations, third-party services, foreign patient information and coordinated incident response.
+
+This approach balances patient safety, legal responsibility, financial cost and the need to support genuine security research.
+
+# Conclusion
+
+The changed requirements demonstrate that security governance must evolve as an organisation expands. Dhanvantri Diagnostics now needs a multi-party authorisation process, stronger third-party controls, improved incident response and careful handling of international patient information.
+
+The recommended decision is to protect patients first, investigate the vulnerability through authorised channels, reject the threat-based payment demand and strengthen the original governance design for future security engagements.

@@ -1,0 +1,102 @@
+# TASK 11 – Final Engagement Plan
+
+## 1. Introduction
+
+The purpose of this engagement plan is to recommend a safe, authorised and practical security-testing approach for Dhanvantri Diagnostics. The plan considers the findings, scope requirements, risk assessment, disclosure policy and lab limitations identified in the previous tasks.
+
+## 2. Who Should Perform the Security Test?
+
+I recommend using an independent professional penetration-testing firm, with support from Dhanvantri Diagnostics' in-house IT administrator.
+
+**Reasons:**
+
+- A professional firm can provide experienced security testers and appropriate testing methods.
+- Independent testing can provide a more objective assessment.
+- The in-house IT administrator understands the company's systems and can coordinate access and emergency response.
+- The organisation can review the findings and arrange remediation with the relevant technical teams.
+
+A relative or inexperienced tester should not independently test production medical systems. The person performing the test must have suitable skills, supervision and written authorisation.
+
+## 3. Documents Required Before Testing
+
+No testing packets should be sent until the required documents are approved and signed.
+
+The following documents are required:
+
+1. **Authorisation letter:** Confirms who has permission to conduct the test.
+2. **Scope statement:** Identifies approved IP addresses, domains, systems and exclusions.
+3. **Rules of Engagement (RoE):** Defines permitted methods, testing dates, restrictions and emergency procedures.
+4. **Non-Disclosure Agreement (NDA):** Protects confidential business and patient information.
+5. **Emergency contact list:** Identifies the people responsible for responding to incidents.
+6. **Third-party permissions:** Written approval from external system owners and service providers where required.
+
+Testing must stop if the scope is unclear or an unexpected third-party system is discovered.
+
+## 4. Limitations and Unverified Areas
+
+The engagement plan must clearly identify what has and has not been verified.
+
+- The Task 4 scope checker was tested using 20 illustrative IP addresses.
+- The lab's Ubuntu VM was configured with a Host-only Adapter.
+- The Ubuntu VM failed to start because of a VirtualBox memory-access error.
+- Actual lab network isolation has not been verified.
+- Production system security has not been tested.
+- Third-party permissions and production authorisations must be obtained before testing.
+
+The report must not claim that a production system or lab network is secure without supporting evidence.
+
+## 5. Scaling the Plan to 400 Franchise Centres
+
+A consistent security-testing process is needed when expanding to 400 franchise centres.
+
+The following approach is recommended:
+
+1. Maintain an inventory of all franchise centres, systems, IP addresses and owners.
+2. Classify systems according to their sensitivity and business importance.
+3. Obtain written authorisation from the relevant system owners.
+4. Use a standard scope template and Rules of Engagement.
+5. Conduct a pilot assessment at a small number of approved centres.
+6. Prioritise critical vulnerabilities and systems handling patient information.
+7. Use standard reporting formats and remediation deadlines.
+8. Track findings centrally and verify that fixes have been completed.
+9. Repeat assessments periodically and after major system changes.
+10. Maintain separate permissions for third-party and cloud-hosted systems.
+
+A phased rollout is safer and easier to manage than testing all 400 centres simultaneously.
+
+## 6. Alternative Approaches – Fixed-Price Testing and Continuous Bug Bounty
+
+| Factor | Fixed-price one-off test | Continuous bug bounty |
+|---|---|---|
+| Cost | Agreed project cost | Ongoing and potentially variable |
+| Coverage | Defined systems and testing period | Continuous submissions within the programme scope |
+| Legal exposure | Easier to control through a signed engagement | Requires clear researcher permissions and safe-harbour rules |
+| Company skills | Professional firm performs the assessment | Internal team must triage and manage reports |
+| Report quality | Usually structured and delivered in a final report | Quality can vary between researchers |
+| Remediation | Findings reviewed at agreed project milestones | Findings may arrive at any time |
+
+### Recommendation
+
+A fixed-price professional penetration test is recommended as the initial approach.
+
+It provides a defined scope, agreed cost, professional reporting and clear responsibilities. After the organisation establishes a mature vulnerability-management process, it can consider a continuous bug bounty programme with strict scope rules, safe-harbour terms and a dedicated response team.
+
+## 7. Final Engagement Procedure
+
+The recommended procedure is:
+
+1. Identify the systems and their owners.
+2. Obtain all required written permissions.
+3. Finalise the scope and Rules of Engagement.
+4. Agree on the testing period and emergency contacts.
+5. Conduct a controlled assessment.
+6. Record findings and assign risk ratings.
+7. Report critical issues immediately through the agreed channel.
+8. Remediate vulnerabilities and verify the fixes.
+9. Prepare the final report and retain appropriate evidence.
+
+## 8. Conclusion
+
+A professional penetration-testing firm supported by the in-house IT team is the recommended approach for Dhanvantri Diagnostics. Written authorisation, a clear scope, third-party permissions and emergency procedures must be in place before testing begins.
+
+A phased security programme can help the organisation extend consistent protection across 400 franchise centres. A fixed-price professional assessment is the best starting point, while a continuous bug bounty programme may be considered after the organisation develops the skills and processes to manage it safely.

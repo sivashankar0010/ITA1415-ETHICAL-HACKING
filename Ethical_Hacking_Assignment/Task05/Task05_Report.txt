@@ -1,0 +1,86 @@
+# TASK 05 – VIRTUAL LAB ENVIRONMENT SETUP
+
+## 1. Objective
+The objective is to design an isolated ethical hacking laboratory for authorised security testing without affecting college networks, production systems, or other external devices.
+
+## 2. Hypervisor Selection
+**Selected hypervisor:** Oracle VirtualBox
+
+VirtualBox is suitable for creating and managing virtual machines on a Windows host computer. It supports isolated virtual networking and snapshots.
+
+## 3. Proposed Lab Machines
+
+| Machine | Purpose |
+|---|---|
+| Kali Linux | Attacker / security testing machine |
+| Metasploitable 2 | Deliberately vulnerable target |
+| DVWA | Vulnerable web application target |
+
+These machines are part of the proposed lab design. They have not all been installed or verified.
+
+## 4. Network Configuration
+**Planned network mode:** Host-only Adapter.
+
+Host-only networking allows virtual machines to communicate through a virtual network without directly connecting them to the physical external network.
+
+**Bridged networking is prohibited** because it can expose vulnerable virtual machines to the college or public network.
+
+### Proposed network diagram
+
+```text
+              Windows Host
+                   |
+          VirtualBox Host-only
+                   |
+          Isolated Lab Network
+             /     |      \
+            /      |       \
+        Kali    Metasploitable   DVWA
+       Attacker     Target       Target
+```
+
+## 5. Snapshots and Tool Versions
+A clean snapshot should be created after each virtual machine is installed and configured. Tool names and version numbers should be recorded before testing.
+
+Planned tools include:
+- Nmap
+- Wireshark
+- Burp Suite
+- Metasploit Framework
+
+Actual versions and snapshots have not yet been recorded because the lab machines are not fully operational.
+
+## 6. Initial Configuration Attempt
+An Ubuntu virtual machine named `ubuntu` was previously configured in VirtualBox. Its Adapter 1 was set to Host-only Adapter, and Cable Connected was enabled.
+
+However, the virtual machine failed to start and displayed a memory access error. The VirtualBox session ended with error `E_FAIL (0x80004005)`.
+
+Therefore, the attacker and vulnerable target machines have not yet been fully installed and tested.
+
+## 7. Network Isolation Verification
+The required ping and route tests have not yet been completed.
+
+Isolation must be verified before any practical security testing. The lab must not be considered isolated until connectivity tests confirm that it cannot reach the public Internet or the college network.
+
+**Status: Pending practical verification.**
+
+## 8. Alternative Lab Approaches
+
+| Approach | Advantages | Limitations |
+|---|---|---|
+| VirtualBox | Local control, snapshots, realistic VM environment | Requires sufficient computer resources |
+| Docker | Lightweight and quick to start | Not identical to a full virtual machine |
+| Hosted cloud lab | Accessible remotely and can provide realistic environments | Requires Internet access and may involve cost |
+
+## 9. Safety Measures
+- Use only deliberately vulnerable lab machines.
+- Keep vulnerable machines on an isolated network.
+- Do not use bridged networking.
+- Take snapshots before testing.
+- Do not scan college or public networks.
+- Verify isolation before beginning practical exercises.
+
+## 10. Conclusion
+VirtualBox with Host-only networking is the proposed environment for the ethical hacking laboratory. The design includes one attacker machine and two vulnerable targets.
+
+The initial Ubuntu VM configuration was attempted, but a startup error prevented completion. Installation of all lab machines, snapshot creation, tool-version recording, and network isolation tests remain pending. No successful isolation test is claimed in this report.

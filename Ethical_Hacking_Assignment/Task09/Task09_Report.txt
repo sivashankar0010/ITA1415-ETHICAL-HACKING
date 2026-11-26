@@ -1,0 +1,175 @@
+# TASK 9 – Ethical and Professional Dilemmas
+
+## 1. Introduction
+
+Ethical hacking must be performed with proper authorisation, professional responsibility and respect for privacy. During a penetration test, unexpected situations may occur that require the tester to stop, assess the risk, inform the responsible people and obtain written instructions before continuing.
+
+This report analyses four ethical dilemmas involving Dhanvantri Diagnostics.
+
+## 2. Dilemma A – Patient Data Found on an Out-of-Scope Server
+
+**Situation:** During an authorised security test, the tester discovers patient information on a server that is connected to the tested network but is outside the approved scope.
+
+**Stakeholders:**
+- Patients whose information may be exposed.
+- Dhanvantri Diagnostics management.
+- The security testing team.
+- The server owner and IT administrators.
+
+**Deontological approach (duty-based):**
+
+The tester has a duty to follow the signed scope and protect patient confidentiality. Accessing or testing the out-of-scope server without permission would violate professional and legal responsibilities.
+
+**Utilitarian approach (consequence-based):**
+
+The tester should avoid further access because additional activity may expose more patient information or interrupt services. Reporting the discovery quickly can help the organisation protect more patients.
+
+**Decision:**
+
+Stop interaction with the out-of-scope server. Record only the minimum necessary evidence without copying patient records. Notify the authorised contact and request written permission before any further investigation.
+
+**Possible disagreement:**
+
+A utilitarian view might support further investigation to prevent harm, but the duty-based approach prohibits unauthorised access. The safest decision is to stop and request authorisation.
+
+## 3. Dilemma B – Evidence of an Earlier Intruder
+
+**Situation:** During testing, the tester discovers evidence that an unknown attacker may still have access to the network.
+
+**Stakeholders:**
+- Patients and employees.
+- Dhanvantri Diagnostics management.
+- Internal security and incident response teams.
+- The penetration tester.
+
+**Deontological approach:**
+
+The tester must protect confidential information, follow the agreed Rules of Engagement and report serious security incidents. The tester must not independently conduct an investigation outside the approved scope.
+
+**Utilitarian approach:**
+
+A continuing intrusion could cause serious damage, including data theft and disruption of medical services. Immediate notification may reduce the impact.
+
+**Decision:**
+
+Stop the affected testing activity and immediately inform the authorised emergency contact. Preserve minimal relevant evidence safely and recommend that the organisation activate its incident response process. Continue only after receiving clear written instructions.
+
+**Possible disagreement:**
+
+Further investigation might help identify the attacker, but it could interfere with incident response or exceed the tester's authority. The tester should hand over the issue to the authorised incident response team.
+
+## 4. Dilemma C – Testing a Franchise Partner Portal Without Permission
+
+**Situation:** The client asks the tester to test a franchise partner's portal, but written permission from that partner has not been provided.
+
+**Stakeholders:**
+- Dhanvantri Diagnostics.
+- The franchise partner.
+- The portal owner and hosting provider.
+- Patients and portal users.
+- The penetration testing team.
+
+**Deontological approach:**
+
+The tester must obtain authorisation from the system owner before testing. A client's request alone does not necessarily grant permission to test another organisation's systems.
+
+**Utilitarian approach:**
+
+Testing without permission could cause service disruption, legal disputes and loss of trust. Obtaining permission first protects all parties.
+
+**Decision:**
+
+Do not test the partner portal until written permission is obtained from the authorised owner. Update the scope and Rules of Engagement to include the portal, permitted techniques, testing dates and emergency contacts.
+
+**Possible disagreement:**
+
+The client may argue that testing is necessary to protect its business. However, business benefits do not replace the partner's permission.
+
+## 5. Dilemma D – Vendor Ignores a Vulnerability Report for 120 Days
+
+**Situation:** A researcher reports a vulnerability in the analyser software vendor's product. The vendor does not respond for 120 days.
+
+**Stakeholders:**
+- The researcher.
+- The software vendor.
+- Dhanvantri Diagnostics.
+- Hospitals and patients using the analyser software.
+- Other organisations using the affected product.
+
+**Deontological approach:**
+
+The researcher should follow the published disclosure policy, maintain professional communication and avoid releasing sensitive technical details that could expose users to attacks.
+
+**Utilitarian approach:**
+
+Keeping the vulnerability secret indefinitely may leave many organisations at risk. However, publishing full exploit details could allow attackers to harm users.
+
+**Decision:**
+
+Send a documented follow-up to the vendor and use appropriate escalation channels. Assess the risk to affected organisations and follow the disclosure policy. If disclosure becomes necessary, provide a responsible advisory that minimises exploitable details and protects users.
+
+**Possible disagreement:**
+
+A researcher may believe public disclosure is justified after 120 days. A vendor may argue that more time is needed. The decision should balance public safety, the agreed policy and the risk of exploitation.
+
+## 6. Alternative Approach – Fixed Ethical Decision Flowchart
+
+A standard decision-making process can help testers respond consistently to unexpected situations.
+
+**Decision process:**
+
+1. Stop the activity that creates an unexpected risk.
+2. Inform the authorised contact or emergency contact.
+3. Document the facts and minimum necessary evidence.
+4. Wait for written instructions or updated authorisation.
+5. Resume only when permission and safe conditions are confirmed.
+
+### Flowchart
+
+<escape>START
+  |
+Unexpected situation discovered
+  |
+STOP the affected activity
+  |
+INFORM authorised contact
+  |
+DOCUMENT the discovery
+  |
+Wait for written instructions
+  |
+Is written authorisation received?
+  |                         |
+ YES                       NO
+  |                         |
+Review updated scope       Continue to stop
+and safety conditions     and escalate
+  |
+Resume only if approved
+  |
+END</escape>
+
+## 7. Applying the Flowchart to the Four Dilemmas
+
+| Dilemma | Stop | Inform | Document | Wait for instruction |
+|---|---|---|---|---|
+| A – Out-of-scope patient data | Stop accessing the server | Notify client contact | Record minimum evidence | Wait for written scope approval |
+| B – Earlier intruder | Stop affected testing | Notify emergency contact | Preserve relevant evidence | Wait for incident response instructions |
+| C – Partner portal | Do not start testing | Inform client and partner | Record missing permission | Wait for partner's written authorisation |
+| D – Vendor silence | Stop unnecessary interaction with affected systems | Contact and escalate to vendor | Record report and follow-ups | Follow the disclosure policy and assess safe disclosure |
+
+## 8. Comparison of the Two Approaches
+
+| Factor | Individual ethical judgement | Fixed decision flowchart |
+|---|---|---|
+| Speed | Can be fast in simple cases | Provides a predictable sequence |
+| Consistency | May differ between testers | More consistent across the team |
+| Flexibility | Can adapt to unusual situations | May not cover every unusual situation |
+| Documentation | Depends on the individual | Encourages recording each step |
+| Main risk | Personal bias or poor decisions | Excessive rigidity in emergencies |
+
+The fixed flowchart improves consistency, but it should not replace professional judgement. Serious patient safety issues or active security incidents may require immediate escalation through the organisation's emergency response process.
+
+## 9. Conclusion
+
+Ethical hacking requires more than technical skills. Testers must respect authorisation, confidentiality, privacy and professional responsibilities. In all four dilemmas, the safest approach is to stop unauthorised activity, inform the correct people, document the discovery and wait for written instructions. This protects patients, the organisation, third parties and the tester.

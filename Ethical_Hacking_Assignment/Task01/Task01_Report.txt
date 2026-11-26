@@ -1,0 +1,127 @@
+# TASK 1 – DEFINE THE HACKER AND CLASSIFY THE ACTORS
+
+**Course:** ITA14 – Ethical Hacking  
+**Assignment:** Assignment 1 – CO1  
+**Task:** 1 – Define the Hacker and Classify the Actors  
+**Marks:** 4
+
+## 1. Introduction
+
+A hacker is a person who uses technical knowledge and computer skills to understand, modify, access or investigate computer systems and networks.
+
+In everyday language, the word hacker is often associated with cybercriminals. However, in computing literature, hacking can also describe creative problem-solving and exploring technology. The same word is used for both creators and criminals because the technical skills may be similar, but their intentions and authorisation differ.
+
+## 2. Classification of Hackers
+
+| Category | Distinguishing attribute |
+|---|---|
+| White-hat hacker | Tests systems with permission to identify and fix security weaknesses. |
+| Black-hat hacker | Accesses systems without permission for harmful or illegal purposes. |
+| Grey-hat hacker | May discover or access weaknesses without permission, even if the intention is not harmful. |
+| Script kiddie | Uses existing hacking tools or scripts without deeply understanding how they work. |
+| Hacktivist | Uses cyber activities to promote a political, social or ideological cause. |
+| Insider | An employee or trusted person who misuses legitimate access or knowledge. |
+| State-sponsored actor | Conducts cyber operations supported or directed by a government. |
+
+## 3. Classification of People in the Dhanvantri Scenario
+
+### A. Administrator's nephew
+
+The part-time IT administrator suggests that his nephew should test the company website because he has already found two bugs in a game.
+
+**Classification:** His exact category cannot yet be confirmed. He may be an inexperienced security enthusiast or a script kiddie, depending on his technical skills.
+
+**Reason:** Finding bugs in a game does not prove that he has professional security-testing skills. He has not been given written authorisation by Dhanvantri Diagnostics.
+
+**Additional information required:**
+- Does he understand security testing?
+- Does he have professional training or experience?
+- Has the company provided written permission?
+- Does he understand the testing scope and rules?
+
+Even if he has good intentions, he must not test the website without proper authorisation.
+
+### B. Unknown email sender
+
+An unknown person emails the company saying that the report-download link can be guessed and requests a reply within seven days.
+
+**Classification:** The sender could be a security researcher, a grey-hat actor or a person attempting extortion. There is insufficient evidence to decide.
+
+**Reason:** The sender has reported a possible vulnerability, but the company does not know whether the person discovered it through authorised testing or unauthorised access.
+
+**Additional information required:**
+- How did the person discover the weakness?
+- Did they access any patient reports?
+- Did they provide safe evidence?
+- Are they demanding money or threatening to publish information?
+- Did they follow a responsible disclosure process?
+
+The company should preserve the email, investigate safely and respond through an authorised security contact.
+
+### C. Person who leaked the competitor's patient reports
+
+Last month, a competitor's patient reports appeared in a public messaging group.
+
+**Classification:** The person responsible may be a black-hat actor or a malicious insider.
+
+**Reason:** Publishing another organisation's confidential patient reports indicates a serious privacy and confidentiality violation. However, the identity and method of access are unknown.
+
+**Additional information required:**
+- Was the person an employee or an external attacker?
+- How were the reports obtained?
+- Was the information stolen through unauthorised access?
+- Was there any deliberate misuse or financial motive?
+
+The company should not assume the identity or method without investigation.
+
+## 4. Difference Between Intent and Authorisation
+
+Intent means the purpose behind an action. Authorisation means having legal permission from the system owner or another person with the proper authority.
+
+Good intentions do not automatically make an action legal.
+
+**Example:** A person discovers a weakness in a hospital website and accesses patient records to prove that the weakness exists. The person may intend to help the hospital, but accessing private records without permission is still unauthorised and may create legal consequences.
+
+Therefore, ethical hacking requires both a legitimate purpose and proper authorisation.
+
+## 5. Alternative Classification Using Two Axes
+
+Instead of classifying only by hat colour, actors can be classified using two factors:
+
+1. Authorisation: Yes or No.
+2. Intent: Benign or Malicious.
+
+| Authorisation | Intent | Example |
+|---|---|---|
+| Yes | Benign | An authorised white-hat security tester. |
+| Yes | Malicious | An authorised insider who deliberately misuses permitted access. |
+| No | Benign | A researcher who tests a website without permission but claims to help. |
+| No | Malicious | An attacker who steals and publishes patient reports. |
+
+### Applying the two-axis method to the scenario
+
+- **Nephew:** No authorisation is currently established. His intent may be benign, but this must be confirmed.
+- **Unknown email sender:** Authorisation is unknown. Intent is also uncertain because the sender's motive and actions have not been verified.
+- **Person who leaked competitor reports:** No authorisation is established; the apparent intent is harmful, although the person's identity and motive remain unverified.
+
+## 6. Comparison of the Two Classification Methods
+
+| Factor | Hat-colour classification | Two-axis classification |
+|---|---|---|
+| Main focus | Common hacker categories and behaviour | Permission and intention |
+| Clarity | Easy for general understanding | Clearer for legal and ethical decisions |
+| Uncertain actors | Some actors are difficult to classify | Unknown facts can be marked as unknown |
+| Board explanation | Simple terminology | Helps explain why permission matters |
+
+The hat-colour method is useful for introducing different types of hackers. The two-axis method is more useful for analysing authorisation and intention in the Dhanvantri engagement.
+
+## 7. Assumptions
+
+- The nephew has not received written authorisation from Dhanvantri Diagnostics.
+- The unknown email sender's identity and method of discovery are not verified.
+- The identity of the person who leaked the competitor's reports is unknown.
+- No evidence is available to confirm whether the leak was caused by an insider or an external attacker.
+
+## 8. Conclusion
+
+A hacker should not be judged only by technical skills or intentions. Authorisation, behaviour and responsibility are also important. Dhanvantri Diagnostics should appoint a qualified security professional under written authorisation, define the testing scope and establish a responsible disclosure process before testing begins.

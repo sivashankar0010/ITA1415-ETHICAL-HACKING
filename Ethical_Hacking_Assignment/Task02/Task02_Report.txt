@@ -1,0 +1,323 @@
+# TASK 2 – APPLY THE ETHICS OF ETHICAL HACKING
+
+**Subject:** ITA1414 – Ethical Hacking  
+**Assignment:** Assignment 1 (CO1)  
+**Task:** Task 2 – Apply the Ethics of Ethical Hacking  
+**Organisation:** Dhanvantri Diagnostics Pvt. Ltd.
+
+## 1. Introduction
+
+Ethics are essential in ethical hacking because security professionals may be given access to computer systems, networks and confidential information. Ethical hackers must use their technical skills responsibly, follow authorised instructions and avoid causing harm.
+
+In the Dhanvantri Diagnostics scenario, the organisation manages approximately 1.2 lakh patient records containing names, phone numbers, medical test results and Aadhaar-linked identifiers. It also operates diagnostic analysers connected to billing computers. Therefore, security testing must protect patient privacy, maintain the availability of diagnostic services and prevent unauthorised access to information.
+
+This report analyses six core ethical principles, two professional codes of ethics, the responsibility to protect patient information, conflicts of interest and the difference between individual conscience and written professional codes.
+
+## 2. Six Core Ethical Principles
+
+### 2.1 Honesty
+
+Honesty means providing truthful and accurate information about security testing, vulnerabilities and findings. An ethical hacker must not hide security weaknesses, create false evidence or exaggerate the severity of a vulnerability.
+
+**Application to Dhanvantri:**
+
+- Report every confirmed vulnerability accurately.
+- Clearly distinguish confirmed findings from assumptions.
+- Do not claim that a system is secure if it has not been tested.
+- Explain the actual risks of an exposed patient-report download link.
+
+**Example:** If the tester discovers that patient reports can be accessed through predictable links, the tester must report the finding honestly rather than hiding it to avoid criticism.
+
+### 2.2 Confidentiality
+
+Confidentiality means protecting information that is not intended for public access. Ethical hackers may encounter sensitive business information, patient records and system credentials during testing.
+
+**Application to Dhanvantri:**
+
+- Never share patient information with unauthorised people.
+- Do not publish confidential findings publicly without following the agreed disclosure process.
+- Keep testing reports and evidence securely stored.
+- Do not upload patient records or credentials to GitHub.
+
+**Example:** If the tester accidentally sees a patient's medical report, they must not forward it to friends, colleagues or social media.
+
+### 2.3 Integrity
+
+Integrity means maintaining the accuracy and reliability of information and systems. Ethical hackers must not modify, delete or damage data without explicit permission.
+
+**Application to Dhanvantri:**
+
+- Avoid changing patient records during testing.
+- Do not delete or modify diagnostic reports.
+- Preserve evidence accurately.
+- Use test accounts and synthetic records wherever possible.
+
+**Example:** If the tester identifies an insecure report-download function, they should demonstrate the weakness using an authorised test account and synthetic report rather than changing real patient records.
+
+### 2.4 Non-maleficence (Do No Harm)
+
+Non-maleficence means avoiding actions that may harm people, systems or organisations. Security testing must be planned to reduce operational and safety risks.
+
+**Application to Dhanvantri:**
+
+- Avoid denial-of-service testing.
+- Do not scan diagnostic analysers without specific vendor approval and a safe testing plan.
+- Avoid testing during critical laboratory operating hours.
+- Stop testing immediately if unexpected disruption occurs.
+
+**Example:** The vendor has warned that scanning diagnostic analysers may cause them to crash and could void their warranty. The tester must exclude those devices from ordinary scanning activities unless an appropriate authorised and vendor-approved testing arrangement exists.
+
+### 2.5 Accountability
+
+Accountability means accepting responsibility for professional actions and maintaining records that demonstrate what was done, when it was done and under whose authority.
+
+**Application to Dhanvantri:**
+
+- Obtain written authorisation before testing.
+- Follow the approved scope and Rules of Engagement (RoE).
+- Maintain testing logs and evidence.
+- Record unexpected events and report them to the authorised contact.
+- Explain any deviation from the approved plan.
+
+**Example:** If a test causes an unexpected interruption to the billing network, the tester must stop the activity, inform the designated contact and document the incident.
+
+### 2.6 Respect for Privacy
+
+Respect for privacy means protecting personal information and limiting access to what is necessary for the authorised task.
+
+**Application to Dhanvantri:**
+
+- Use synthetic patient records for demonstrations.
+- Access only the minimum information necessary.
+- Avoid viewing unrelated patient records.
+- Mask names, phone numbers and Aadhaar-linked identifiers in evidence.
+- Never expose patient information in public reports or repositories.
+
+**Example:** If a vulnerability can be demonstrated using one authorised test account, the tester should not access hundreds of patient reports to prove the same issue.
+
+## 3. Comparison of Professional Codes of Ethics
+
+Professional codes provide recognised standards that guide cybersecurity professionals in making responsible decisions.
+
+### 3.1 ACM Code of Ethics and Professional Conduct
+
+The Association for Computing Machinery (ACM) publishes a professional code of ethics for computing professionals.
+
+Important principles include:
+
+1. **Contribute to society and human well-being:** Computing professionals should consider the effect of their work on people and society.
+2. **Avoid harm:** Professionals should avoid actions that cause unnecessary damage.
+3. **Be honest and trustworthy:** Security findings must be communicated accurately.
+4. **Respect privacy:** Personal information must be protected.
+5. **Honor confidentiality:** Confidential information must not be disclosed without proper authority.
+6. **Respect existing rules and agreements:** Professionals should respect applicable policies, agreements and responsibilities.
+
+**Application to Dhanvantri:**
+
+The ACM principles support protecting patient information, avoiding harmful testing on diagnostic equipment and communicating security findings responsibly. The tester must work within the agreed authorisation and follow an appropriate disclosure process.
+
+### 3.2 ISC2 Code of Professional Conduct
+
+ISC2 provides a code of professional conduct for cybersecurity professionals.
+
+Its four main canons are:
+
+1. Protect society, the common good, necessary public trust and confidence, and the infrastructure.
+2. Act honourably, honestly, justly, responsibly and legally.
+3. Provide diligent and competent service to principals.
+4. Advance and protect the profession.
+
+**Application to Dhanvantri:**
+
+The first canon is especially important because patient safety and healthcare services must be protected. The second requires lawful and responsible conduct. The third requires competent testing within the agreed scope. The fourth encourages professional behaviour and responsible vulnerability reporting.
+
+### 3.3 Comparison of ACM and ISC2
+
+| Area | ACM Code | ISC2 Code |
+|---|---|---|
+| Main focus | Ethical computing and public well-being | Professional cybersecurity conduct |
+| Avoiding harm | Explicitly requires avoiding harm | Protects society and infrastructure |
+| Honesty | Requires honesty and trustworthiness | Requires honourable and honest conduct |
+| Privacy | Respect for privacy | Protection of public trust and responsible conduct |
+| Confidentiality | Honour confidentiality | Professional responsibilities and lawful conduct |
+| Authorisation | Supports respecting rules and agreements | Requires responsible and legal professional service |
+| Disclosure | Supports confidentiality and responsible communication | Supports responsible and professional conduct |
+
+**Analysis:**
+
+Both codes encourage responsible behaviour, honesty, protection of information and consideration of public safety. ACM provides broad ethical guidance for computing professionals, while ISC2 focuses on professional cybersecurity responsibilities.
+
+Neither code should be treated as permission to access a system. The tester must still obtain valid written authorisation, follow the approved scope and comply with applicable laws.
+
+## 4. Balancing Client Confidentiality with the Duty to Protect Patients
+
+An ethical hacker has a responsibility to protect the client's confidential information. However, the tester must also consider the privacy and safety of patients whose personal information may be exposed.
+
+These responsibilities can create an ethical conflict.
+
+For example, suppose the tester discovers that patient reports can be accessed by unauthorised users through predictable download links.
+
+The tester should:
+
+1. Stop unnecessary access to the affected reports.
+2. Avoid downloading or copying real patient information.
+3. Record minimum evidence using an authorised test account or synthetic data where possible.
+4. Inform the designated security contact through the agreed reporting channel.
+5. Recommend urgent steps to restrict unauthorised access.
+6. Follow applicable legal, contractual and organisational reporting requirements.
+7. Maintain confidentiality while ensuring that the responsible organisation is informed.
+
+**Ethical analysis:**
+
+Client confidentiality must not be used as an excuse to ignore a serious patient-data exposure. At the same time, the tester must not independently publish confidential patient information. The appropriate response is to notify the authorised responsible parties through a documented and lawful process.
+
+## 5. Ethical Handling of Real Patient Data
+
+Patient records are sensitive personal information. The tester must follow the principle of minimum necessary access.
+
+The following controls should be followed:
+
+### 5.1 Minimum Access
+
+- Access only the records required to verify the authorised security issue.
+- Use a designated test account wherever possible.
+- Avoid browsing unrelated patient records.
+- Do not access information outside the approved scope.
+
+### 5.2 No Unnecessary Copying
+
+- Do not download patient reports unnecessarily.
+- Do not create personal copies of patient databases.
+- Do not transfer patient information to personal devices or cloud storage.
+- Use synthetic or anonymised data for demonstrations.
+
+### 5.3 Secure Evidence Storage
+
+- Store authorised evidence in a restricted and protected location.
+- Redact names, phone numbers and Aadhaar-linked identifiers.
+- Keep testing logs separate from real patient information.
+- Never commit confidential records, credentials or sensitive traffic to a public GitHub repository.
+
+### 5.4 Secure Destruction
+
+- Delete temporary copies when they are no longer required and when permitted by the agreed retention and evidence-handling procedure.
+- Follow the organisation's secure deletion policy.
+- Confirm that unnecessary copies are not retained in temporary folders or shared storage.
+- Preserve only the evidence that must be retained under the applicable agreement or legal requirements.
+
+These controls reduce the possibility of accidental disclosure and protect patient privacy.
+
+## 6. Conflicts of Interest
+
+A conflict of interest occurs when a person's personal, financial or professional interests may influence their judgement.
+
+The assignment gives an example of a tester who also sells the remediation work created by the security findings.
+
+**Example:**
+
+A security testing company discovers several vulnerabilities in Dhanvantri's website. The same company also offers paid remediation services. It may have a financial interest in identifying more problems or recommending unnecessary additional work.
+
+This creates a potential conflict of interest.
+
+**Other examples in the scenario:**
+
+- The administrator asks their nephew to test the website without checking his qualifications or obtaining formal authorisation.
+- A tester has a personal relationship with the software vendor and avoids reporting a serious vulnerability.
+- A tester hides a security issue because reporting it may affect a business relationship.
+
+**How to manage conflicts of interest:**
+
+1. Disclose personal and financial relationships.
+2. Separate security assessment from commercial remediation decisions where practical.
+3. Provide evidence-based findings.
+4. Avoid exaggerating vulnerabilities to obtain additional work.
+5. Require independent review of important findings.
+6. Ensure that the client's interests and patient safety remain the priority.
+
+A professional tester must act fairly and transparently, even when doing so may reduce personal or financial benefits.
+
+## 7. Alternative Approach: Individual Conscience Versus a Written Professional Code
+
+Ethical behaviour could be based only on an individual's personal conscience, or it could be guided by a written professional code with clearly defined responsibilities.
+
+### 7.1 Individual Conscience
+
+Individual conscience means that each tester decides what is right or wrong based on personal values and beliefs.
+
+**Advantages:**
+
+- Allows personal judgement in unusual situations.
+- Can encourage individual responsibility.
+- May help testers respond flexibly to unexpected problems.
+
+**Disadvantages:**
+
+- Different testers may make different decisions about the same issue.
+- Personal beliefs may conflict with professional responsibilities.
+- Decisions may be difficult to audit.
+- The organisation may find it difficult to prove that proper procedures were followed during a dispute.
+
+### 7.2 Written Professional Code
+
+A written professional code defines expected behaviour and provides consistent standards for all testers.
+
+**Advantages:**
+
+- Provides common ethical expectations.
+- Improves consistency between different testers.
+- Makes decisions easier to review and audit.
+- Helps the organisation demonstrate responsible professional conduct.
+- Provides guidance when conflicts or unexpected situations arise.
+
+**Disadvantages:**
+
+- A written code may not cover every possible situation.
+- Testers may follow rules mechanically without considering the wider consequences.
+- Regular training and updates are necessary.
+
+### 7.3 Comparison
+
+| Evaluation area | Individual conscience | Written professional code |
+|---|---|---|
+| Consistency | May differ between testers | Provides common standards |
+| Auditability | Decisions may be difficult to verify | Decisions can be compared with written duties |
+| Dispute protection | Less documented evidence of expected conduct | Provides evidence of professional expectations |
+| Flexibility | Allows personal judgement | May require interpretation in unusual cases |
+| Responsibility | Depends heavily on the individual | Shared professional expectations |
+
+### 7.4 Recommended Approach
+
+For Dhanvantri Diagnostics, a written professional code supported by individual conscience is the best approach.
+
+The organisation should establish written ethical requirements, obtain signed agreements and provide guidance to all testers. Individual judgement should still be used when unexpected situations arise, but it must remain consistent with professional standards, legal requirements and patient safety.
+
+This approach provides better consistency, auditability and protection during disputes than relying only on individual conscience.
+
+## 8. Overall Application to Dhanvantri Diagnostics
+
+The organisation handles sensitive patient information and operates diagnostic equipment that supports healthcare services. Therefore, the security engagement must be governed by strong ethical responsibilities.
+
+The testing team should:
+
+- Obtain written authorisation before beginning testing.
+- Follow the agreed scope and Rules of Engagement.
+- Avoid unauthorised access to patient records.
+- Use synthetic data wherever possible.
+- Exclude diagnostic analysers from unsafe testing activities.
+- Maintain confidentiality and secure evidence.
+- Report vulnerabilities honestly and responsibly.
+- Disclose conflicts of interest.
+- Maintain accurate testing records.
+- Stop work if an activity creates unexpected risk.
+
+These measures help the organisation improve security without unnecessarily affecting patients, staff or diagnostic operations.
+
+## 9. Conclusion
+
+Ethics are a fundamental part of ethical hacking. Honesty, confidentiality, integrity, non-maleficence, accountability and respect for privacy guide professionals in performing security testing responsibly.
+
+The ACM and ISC2 codes provide important professional guidance. Ethical hackers must balance client confidentiality with patient protection, minimise access to real patient data, avoid unnecessary copying and securely destroy temporary evidence when permitted.
+
+Conflicts of interest must be disclosed and managed transparently. A written professional code supported by individual conscience is the most appropriate approach for Dhanvantri Diagnostics because it improves consistency, auditability and accountability.
+
+Therefore, ethical hacking should not be judged only by the vulnerabilities discovered, but also by whether the testing was authorised, responsible, lawful and safe for the people whose information and services are involved.

@@ -1,0 +1,126 @@
+# TASK 7 – Design a Responsible-Disclosure Policy
+
+## 1. Introduction
+
+Responsible vulnerability disclosure is a process through which security researchers report vulnerabilities to an organisation so that the organisation can investigate and fix them before the details are publicly shared.
+
+Dhanvantri Diagnostics handles sensitive patient information, including medical reports and personal identifiers. Therefore, it needs a clear vulnerability-disclosure policy to protect patients and encourage ethical security research.
+
+## 2. Types of Vulnerability Disclosure
+
+### A. Full Disclosure
+
+Full disclosure means publishing the vulnerability details publicly, including technical information, sometimes before the organisation has fixed the issue.
+
+**Advantage:** It creates public awareness and encourages organisations to fix security problems quickly.
+
+**Risk:** Attackers may use the published information to exploit vulnerable systems before a patch is available.
+
+### B. Responsible or Coordinated Disclosure
+
+Responsible disclosure means reporting the vulnerability privately to the organisation and allowing reasonable time for investigation and remediation before public disclosure.
+
+**Advantage:** The organisation gets an opportunity to fix the vulnerability before attackers receive public technical details.
+
+**Risk:** The organisation may delay its response or fail to fix the problem within the agreed timeline.
+
+### C. Non-Disclosure
+
+Non-disclosure means keeping vulnerability information private and not publishing it publicly.
+
+**Advantage:** It avoids immediately exposing technical details that attackers could misuse.
+
+**Risk:** If the organisation does not fix the vulnerability, the weakness may remain unnoticed and continue to threaten users.
+
+## 3. Draft Vulnerability-Disclosure Policy for Dhanvantri Diagnostics
+
+### Dhanvantri Diagnostics – Security Vulnerability Disclosure Policy
+
+**Purpose**
+
+Dhanvantri Diagnostics welcomes good-faith security research that helps protect its websites, applications and patient information.
+
+**Scope**
+
+Researchers may report security vulnerabilities affecting officially listed Dhanvantri websites and applications. Medical analysers, third-party cloud infrastructure, SMS gateways and other systems not owned or explicitly authorised by Dhanvantri are excluded unless separate written permission is provided.
+
+**How to Report**
+
+Researchers should report vulnerabilities through the organisation's designated security contact or official security reporting email address. Reports should include:
+
+- A clear description of the vulnerability.
+- The affected website or application.
+- Steps to reproduce the issue safely.
+- Potential security impact.
+- Supporting evidence without exposing real patient information.
+
+**Acknowledgement Time**
+
+Dhanvantri aims to acknowledge reports within 3 business days.
+
+**Investigation and Patch Targets**
+
+The organisation aims to:
+
+- Complete initial assessment within 7 business days.
+- Provide progress updates during investigation.
+- Target remediation within 30 days for critical vulnerabilities, 60 days for high-risk vulnerabilities and 90 days for other valid vulnerabilities.
+
+These are target timelines and may be adjusted depending on complexity and patient-safety risks.
+
+**Researcher Responsibilities**
+
+Researchers must:
+
+- Perform only authorised and permitted testing.
+- Avoid accessing, copying, modifying or deleting patient information.
+- Avoid denial-of-service attacks and disruption of medical services.
+- Never conduct social engineering against patients.
+- Avoid testing third-party systems without written permission.
+- Stop testing and report immediately if sensitive information or a serious operational risk is encountered.
+- Never demand money through threats or extortion.
+
+**Safe-Harbour Statement**
+
+Dhanvantri will not pursue legal action against researchers who act in good faith, follow this policy, remain within the authorised scope and avoid harming patients, systems or data. This statement does not authorise unlawful access or override applicable laws and third-party rights.
+
+**Researcher Recognition**
+
+With the researcher's permission, Dhanvantri may acknowledge their contribution after the vulnerability has been resolved.
+
+**Disclosure Timeline**
+
+The organisation prefers coordinated disclosure. A reasonable disclosure date should be agreed between the organisation and researcher, considering the seriousness of the vulnerability and the time required to protect affected users.
+
+## 4. Reward Request Versus Threatening to Publish
+
+A researcher may politely ask whether the organisation offers a reward after submitting a genuine vulnerability report. This is different from threatening to publish confidential information unless money is paid.
+
+A legitimate reward request is professional and does not involve threats. Threatening to publish unless paid may amount to extortion or coercive behaviour and is not responsible security research.
+
+## 5. Disclosure Timelines: 45, 90 and 120 Days
+
+| Timeline | Advantages | Disadvantages |
+|---|---|---|
+| 45 days | Encourages quick remediation and reduces exposure | May be too short for complex vulnerabilities |
+| 90 days | Provides a reasonable period for investigation and patching | Serious vulnerabilities may remain exposed for too long |
+| 120 days | Allows more time for complicated systems and coordinated fixes | Delayed disclosure may increase risk to users |
+
+For Dhanvantri, a 90-day coordinated-disclosure target is a reasonable general approach. Critical patient-safety vulnerabilities should receive faster attention.
+
+## 6. Alternative Approach – Private Email Reporting
+
+Instead of publishing a formal disclosure policy, Dhanvantri could accept vulnerability reports through a private email address.
+
+| Factor | Published disclosure policy | Private email approach |
+|---|---|---|
+| Predictability | Clear reporting steps and timelines | Researchers may not know what to expect |
+| Legal protection | Provides clear scope and safe-harbour conditions | Unclear permissions may create legal uncertainty |
+| Report handling | Establishes a defined response process | Reports may be delayed, ignored or sent to the wrong team |
+| Accountability | Supports consistent tracking | Difficult to maintain consistent handling |
+
+A private email address is useful as a reporting channel, but it should be supported by a published policy explaining the rules and response process.
+
+## 7. Conclusion
+
+A responsible-disclosure policy helps Dhanvantri Diagnostics receive vulnerability reports safely and professionally. It protects patient privacy, encourages ethical researchers and gives the organisation time to correct security weaknesses. A clear scope, acknowledgement process, remediation targets and safe-harbour wording are important parts of an effective policy.

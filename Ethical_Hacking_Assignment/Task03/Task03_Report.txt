@@ -1,0 +1,197 @@
+# TASK 3 – MAP ACTIONS TO THE LEGAL SYSTEM
+
+## 1. Introduction
+
+Ethical hacking must follow the laws of the country in which the systems and data are located. A person may have a good intention to improve security, but this does not automatically make every testing activity legal. The tester must have proper authority, remain within the approved scope and protect personal information.
+
+In the Dhanvantri Diagnostics Pvt. Ltd. scenario, the company stores patient names, phone numbers, test results and Aadhaar-linked identifiers. Therefore, unauthorised access, copying, disclosure or damage to its systems may create serious legal and privacy risks.
+
+This report explains the relevant Indian laws, CERT-In directions, limits of written authorisation and one international comparison. It is an academic analysis, not legal advice.
+
+## 2. Information Technology Act, 2000 (amended in 2008)
+
+The Information Technology Act, 2000 is an important Indian law dealing with electronic records, computer resources and cyber offences. The following sections are relevant to the Dhanvantri engagement.
+
+| Section | What it covers |
+|---|---|
+| Section 43 | Provides for compensation when a person, without permission, accesses or damages a computer resource, downloads or copies data, introduces a virus, disrupts a system or denies access. |
+| Section 65 | Covers knowingly or intentionally concealing, destroying or altering computer source code that is legally required to be maintained. |
+| Section 66 | Makes acts covered by Section 43 criminal offences when done dishonestly or fraudulently. |
+| Section 66B | Covers dishonestly receiving or retaining stolen computer resources or communication devices, knowing or having reason to believe they are stolen. |
+| Section 66C | Covers identity theft, including fraudulent use of another person's electronic signature, password or unique identification feature. |
+| Section 66D | Covers cheating by pretending to be another person through a computer or communication resource. |
+| Section 66F | Covers cyber terrorism, including specified acts intended to threaten India's security, sovereignty or integrity. |
+| Section 69 | Gives the Government power, subject to the Act and prescribed procedure, to direct interception, monitoring or decryption of information in specified circumstances. |
+| Section 70 | Covers protected systems and unauthorised access to computer resources declared as protected systems by the Government. |
+| Section 72 | Covers breach of confidentiality and privacy by a person who obtains access to information under powers granted by the Act and discloses it without the required consent or authority. |
+
+### Application to Dhanvantri
+
+A tester who accesses patient reports without permission may create legal risk under Section 43. If the act is dishonest or fraudulent, Section 66 may also become relevant.
+
+Copying patient records to a personal laptop or sharing them with another person could create privacy and confidentiality risks. Using another person's credentials may raise concerns under Section 66C. Pretending to be a patient or employee to obtain information may raise concerns under Section 66D.
+
+A tester must not assume that every section applies to every security test. The facts, intention, authority, type of data and actual conduct must be examined. Sections 69 and 70 have specific legal meanings and are not general permissions for private testers to monitor or access systems.
+
+## 3. Digital Personal Data Protection Act, 2023
+
+The Digital Personal Data Protection Act, 2023 (DPDP Act) establishes a framework for processing digital personal data in India. It recognises the rights of individuals and the need for lawful processing of personal data.
+
+Relevant concepts include:
+
+- **Data Principal:** The individual to whom personal data relates. Dhanvantri's patients are Data Principals.
+- **Data Fiduciary:** A person or organisation that determines the purpose and means of processing personal data.
+- **Data Processor:** A person who processes personal data on behalf of a Data Fiduciary.
+
+### Responsibilities in the scenario
+
+**Dhanvantri Diagnostics**
+
+Dhanvantri is likely to be the Data Fiduciary because it determines why and how patient information is collected and used. Under the Act's framework, its responsibilities include having a lawful basis for processing, providing required notices, protecting personal data, handling relevant requests and managing personal data breaches.
+
+**The ethical-hacking firm**
+
+If the firm handles patient information only on Dhanvantri's documented instructions, it is likely acting as a Data Processor for that activity. Its contract should require it to use information only for the authorised test, restrict access, protect evidence, report incidents promptly and securely delete or return information when the engagement ends.
+
+The firm must not use patient data for its own purposes or retain unnecessary copies. Its own independent legal obligations must also be considered.
+
+### Important commencement note
+
+The DPDP Act received presidential assent on 11 August 2023. However, it does not all commence on one date. The Government's notification dated 13 November 2025 introduced a phased commencement schedule.
+
+As of 31 October 2026:
+- Certain institutional and preliminary provisions have commenced.
+- The provisions in Sections 3–17, including the main Data Fiduciary obligations in Sections 4–10, are scheduled to commence eighteen months after 13 November 2025.
+- Some other provisions have a one-year commencement period.
+
+Therefore, the main operational obligations should not be described as already fully in force on 31 October 2026. Dhanvantri should prepare for them and obtain legal advice on the laws and obligations applicable on the actual date of the engagement.
+
+## 4. CERT-In incident-reporting directions
+
+CERT-In is India's national agency for responding to specified cybersecurity incidents. Its directions dated 28 April 2022 were issued under Section 70B(6) of the Information Technology Act.
+
+Important requirements include:
+
+1. **Six-hour reporting:** Specified cyber incidents must be reported to CERT-In within six hours of noticing them or being informed about them.
+2. **Secure logs:** Covered organisations must enable ICT system logs and maintain them securely for a rolling period of 180 days within Indian jurisdiction.
+3. **Time synchronisation:** ICT system clocks must be synchronised with the specified reliable time sources.
+4. **Point of contact:** Covered organisations must designate a point of contact for communication with CERT-In.
+5. **Cooperation:** Organisations must provide information and assistance when required by CERT-In directions.
+
+### Who has responsibilities?
+
+Dhanvantri is a body corporate and should assess and comply with the directions applicable to it. The ethical-hacking firm must also assess its own obligations if it falls within a covered category, such as a body corporate. Cloud providers and other service providers may have their own separate responsibilities.
+
+The firm should immediately notify Dhanvantri of a suspected reportable incident through the agreed emergency contact. The parties should not wait for the final penetration-test report before escalating a potentially reportable incident.
+
+A vulnerability finding is not automatically the same as a reportable cyber incident. The facts and the categories in the CERT-In directions must be checked.
+
+## 5. Why written authorisation does not make every action legal
+
+Written authorisation is essential, but it does not give unlimited permission.
+
+For example:
+
+- Dhanvantri may authorise testing of its own patient portal, but this does not automatically authorise testing of a franchise partner's separate portal.
+- If the portal is hosted by a cloud provider, Dhanvantri's permission may not give the tester permission to attack the provider's infrastructure or other customers' systems.
+- An SMS gateway may belong to a third-party service provider. Permission from Dhanvantri alone may not cover testing that provider's systems.
+- Patient information must still be handled lawfully and securely. Authorisation to test does not mean the tester can download or publish real patient records.
+- The analyser network is excluded because testing could disrupt medical equipment and affect patient services.
+
+Before testing a third-party system, the firm must confirm that the party with legal authority over that system has granted the required permission. The scope, methods and limits must be documented.
+
+## 6. International comparison – United Kingdom
+
+The United Kingdom has the Computer Misuse Act 1990.
+
+Section 1 of this Act deals with unauthorised access to computer material. It covers a person who causes a computer to perform a function intending to obtain access to a program or data, where the access is unauthorised and the person knows it is unauthorised.
+
+This provides a useful comparison with the Indian IT Act because both legal systems address unauthorised access to computer resources.
+
+### Safe harbour for good-faith research
+
+A person should not assume that good intentions automatically protect them from legal consequences. In the UK comparison, Section 1 focuses on whether access was authorised and whether the person knew it was unauthorised.
+
+Similarly, an ethical hacker in India should not rely only on a claim that the purpose was to improve security. The tester needs clear permission and must remain within its limits.
+
+The assignment's idea of safe harbour means protection for qualifying good-faith security research. It should not be treated as a general legal exemption for unauthorised testing. The firm should obtain written permission and follow the agreed disclosure process.
+
+## 7. Alternative legal-analysis method: action-based approach
+
+Instead of studying only one legal section at a time, a tester can ask four questions before taking an action:
+
+1. What action will I perform?
+2. Whose system or data will I access?
+3. Who has authorised the action?
+4. What is the purpose and possible impact?
+
+The following table applies this method to typical testing activities.
+
+| Tester action | Legal concern | Safe decision |
+|---|---|---|
+| 1. Accessing an approved test page | Section 43 and authorisation | Proceed only within written scope. |
+| 2. Accessing a patient report without approval | Section 43; possible privacy issues | Stop and report the exposure. |
+| 3. Copying patient records | Section 43 and data-protection risks | Do not copy real patient records. |
+| 4. Damaging or changing a system | Section 43 and possible Section 66 | Do not perform destructive testing unless specifically lawful and approved; avoid it in this engagement. |
+| 5. Changing legally required source code records | Section 65 | Never alter or destroy such records. |
+| 6. Using another person's password | Section 66C may be relevant | Do not use credentials without explicit authority. |
+| 7. Pretending to be a patient or employee | Section 66D may be relevant | Do not impersonate real users. |
+| 8. Testing a franchise partner's portal | Authorisation and possible Section 43 concerns | Obtain the partner's written permission first. |
+| 9. Testing a cloud provider's infrastructure | Third-party ownership and authorisation | Obtain the provider's required approval; stay within the permitted scope. |
+| 10. Disclosing patient information publicly | Sections 72 or 72A may be relevant depending on the facts, as well as privacy and contractual duties | Use sanitised evidence and follow responsible disclosure. |
+
+### Comparison of the two approaches
+
+**Section-by-section approach**
+
+- Gives a clear understanding of what each legal provision covers.
+- Helps the firm prepare a legal reference and compliance checklist.
+- Can be difficult for a tester to use quickly during a live engagement.
+- There is a risk of misunderstanding a section if the facts are not considered.
+
+**Action-based approach**
+
+- Helps a tester make practical decisions before acting.
+- Makes authority, ownership and impact easier to check.
+- Is useful during real testing because it connects actions to risks.
+- May miss a relevant legal provision if the tester does not know the law well.
+
+**My recommendation:** Use both approaches together. The section-by-section method provides legal knowledge, while the action-based method helps the tester apply that knowledge safely.
+
+## 8. Law versus interpretation
+
+This report distinguishes legal statements from my application of those statements.
+
+**Statements taken from official legal sources:**
+- Section 43 of the IT Act covers specified unauthorised acts involving computer resources.
+- Section 66 addresses dishonest or fraudulent acts covered by Section 43.
+- Section 1 of the UK Computer Misuse Act addresses unauthorised access to computer material.
+- CERT-In's 2022 directions specify six-hour reporting for listed cyber incidents and 180-day log retention for covered entities.
+- The DPDP Act has a phased commencement schedule under the Government notification dated 13 November 2025.
+
+**My interpretation for Dhanvantri:**
+- The firm should not test analysers because the risk of disrupting medical services is too high.
+- The firm should not access franchise partner or cloud-provider systems without the relevant party's permission.
+- Patient data should not be copied into the firm's evidence folder.
+- The firm should immediately notify Dhanvantri if it discovers a suspected incident that may require reporting.
+- Dhanvantri should prepare its privacy and security processes for the DPDP Act provisions scheduled to commence later.
+
+These recommendations apply the legal requirements to the scenario. They are not a court decision or a substitute for advice from a qualified lawyer.
+
+## 9. Conclusion
+
+Indian cyber law makes authorisation, responsible access and protection of information important parts of ethical hacking. The Information Technology Act addresses unauthorised access, damage, identity theft, impersonation and confidentiality breaches. The DPDP Act provides a framework for protecting digital personal data, with a phased commencement schedule. CERT-In directions also require covered organisations to report specified incidents and maintain system logs.
+
+For Dhanvantri, the safest approach is to obtain written permission from every relevant system owner, define the testing scope clearly, avoid analyser and third-party systems without approval, protect patient information and follow the incident-reporting process.
+
+Ethical hacking is lawful and responsible only when the tester follows the applicable law, respects the limits of authorisation and avoids unnecessary harm.
+
+## 10. References
+
+1. Government of India, Information Technology Act, 2000, as amended. India Code: https://www.indiacode.nic.in/bitstream/123456789/13116/1/it_act_2000_updated.pdf
+2. Government of India, Digital Personal Data Protection Act, 2023. India Code: https://www.indiacode.nic.in/bitstream/123456789/22037/1/a2023-22.pdf
+3. Ministry of Electronics and Information Technology, commencement notification G.S.R. 843(E), 13 November 2025: https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf
+4. CERT-In, Directions under Section 70B(6), 28 April 2022: https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf
+5. United Kingdom, Computer Misuse Act 1990, Section 1: https://www.legislation.gov.uk/ukpga/1990/18/section/1
+
+**Note:** This report is prepared for academic purposes and is not legal advice. The applicable law and commencement dates should be checked again before any real engagement.

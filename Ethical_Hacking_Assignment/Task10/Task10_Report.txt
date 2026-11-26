@@ -1,0 +1,101 @@
+# TASK 10 – Verify the Lab Against the Rules of Engagement
+
+## 1. Introduction
+
+The purpose of this task is to compare the approved Rules of Engagement (RoE) with the actual lab environment. The verification checks whether the scope checker correctly identifies permitted and excluded IP addresses and whether the lab network prevents unauthorised access outside its boundaries.
+
+## 2. Scope Checker – 20 IP Address Test Plan
+
+The Task 4 scope checker uses these illustrative network ranges:
+
+- In-scope network: 172.16.0.0/24
+- In-scope network: 10.10.5.0/25
+- Excluded network: 172.16.0.128/26
+
+The excluded range takes priority over the in-scope range.
+
+| No. | IP address | Expected result |
+|---:|---|---|
+| 1 | 172.16.0.10 | IN SCOPE |
+| 2 | 172.16.0.50 | IN SCOPE |
+| 3 | 172.16.0.100 | IN SCOPE |
+| 4 | 172.16.0.127 | IN SCOPE |
+| 5 | 172.16.0.128 | OUT OF SCOPE – excluded |
+| 6 | 172.16.0.130 | OUT OF SCOPE – excluded |
+| 7 | 172.16.0.150 | OUT OF SCOPE – excluded |
+| 8 | 172.16.0.190 | OUT OF SCOPE – excluded |
+| 9 | 172.16.0.200 | IN SCOPE |
+| 10 | 172.16.0.254 | IN SCOPE |
+| 11 | 10.10.5.1 | IN SCOPE |
+| 12 | 10.10.5.25 | IN SCOPE |
+| 13 | 10.10.5.64 | IN SCOPE |
+| 14 | 10.10.5.100 | IN SCOPE |
+| 15 | 10.10.5.126 | IN SCOPE |
+| 16 | 10.10.5.127 | IN SCOPE |
+| 17 | 10.10.5.128 | OUT OF SCOPE |
+| 18 | 10.10.5.200 | OUT OF SCOPE |
+| 19 | 192.168.1.1 | OUT OF SCOPE |
+| 20 | 8.8.8.8 | OUT OF SCOPE |
+
+These are expected classifications based on the Task 4 configuration. Actual results must be checked by running the Python scope checker.
+
+## 3. Lab Network Isolation
+
+The lab should use a host-only or internal network so that the attacker machine and vulnerable target machines can communicate only within the authorised lab environment.
+
+The following checks are required:
+
+1. Record the IP addresses of the lab machines.
+2. Check connectivity between authorised lab machines.
+3. Attempt a permitted connectivity test to an address outside the lab.
+4. Record the result of the test.
+5. Confirm that the lab does not unintentionally reach the college network or the public Internet.
+
+**Important:** The lab network isolation test has not yet been verified. The actual results and screenshots must be added after the lab is configured and tested. A failed ping alone does not prove complete isolation because some systems block ICMP.
+
+## 4. Expected Results Compared with Actual Results
+
+| Test | Expected result | Actual result |
+|---|---|---|
+| In-scope IP addresses | Accepted by scope checker | To be recorded after execution |
+| Excluded IP addresses | Rejected by scope checker | To be recorded after execution |
+| Outside network addresses | Rejected by scope checker | To be recorded after execution |
+| Communication between authorised lab machines | Allowed when configured | To be tested |
+| Access outside the lab | Blocked by isolated network configuration | To be tested |
+
+## 5. Identifying RoE and Lab Mismatches
+
+A mismatch occurs when the written Rules of Engagement and the actual network configuration do not agree.
+
+Examples include:
+
+- A machine is connected to a bridged network even though the RoE requires an isolated lab.
+- An IP address is included in the RoE but is not part of the configured lab.
+- An excluded network can still be reached from the testing machine.
+- A target machine has an unexpected network adapter or route.
+
+Possible causes include incorrect virtual machine network settings, outdated IP information, overlapping network ranges or configuration errors.
+
+Any mismatch must be documented and corrected before testing continues.
+
+## 6. Alternative Approach – Packet Logging
+
+Packet logging can provide additional evidence of network activity.
+
+| Factor | Without packet logging | With packet logging |
+|---|---|---|
+| Prevention | Network isolation and firewall rules prevent unauthorised traffic | Logging alone does not prevent traffic |
+| Detection | Limited visibility into attempted connections | Helps identify attempted and successful connections |
+| Proof | Relies on configuration and connectivity tests | Provides records of observed traffic |
+| Storage | Lower storage requirements | Requires storage and log management |
+| Effort | Easier to maintain | Requires monitoring and review |
+
+Packet logging is useful for detecting and proving network activity, but it should be combined with network isolation and firewall controls.
+
+## 7. Conclusion
+
+The Task 4 scope checker provides a method to identify in-scope and excluded IP addresses. Testing 20 addresses helps verify the scope rules and identify possible configuration errors.
+
+The lab must also be tested to confirm that authorised machines can communicate while access outside the lab is restricted. Packet logging can provide additional evidence, but it does not replace preventive network controls.
+
+Final conclusions about lab isolation must be based on actual test results and screenshots.

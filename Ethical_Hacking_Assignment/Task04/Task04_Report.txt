@@ -1,0 +1,208 @@
+# TASK 4 – WRITE AUTHORISATION AND RULES OF ENGAGEMENT
+
+## 1. Introduction
+
+Before performing an ethical hacking or penetration-testing activity, the tester must obtain written permission from the organisation that owns or controls the systems. The permission must clearly explain what can be tested, when testing can happen, which techniques are allowed and what activities are prohibited.
+
+For Dhanvantri Diagnostics Pvt. Ltd., this is especially important because the company handles sensitive patient information and operates medical analyser systems. An uncontrolled security test could expose patient data or interrupt medical services.
+
+The purpose of this report is to prepare an authorisation plan and Rules of Engagement (RoE) for a safe and controlled security assessment.
+
+## 2. Documents required before testing
+
+The following documents must be prepared and approved before any testing begins.
+
+### 2.1 Scope statement
+
+The scope statement identifies the systems and resources that may be tested.
+
+It should include:
+- Approved IP addresses and IP ranges.
+- Approved domain names and subdomains.
+- Approved test applications and environments.
+- Systems and services that are excluded.
+- Testing dates and permitted time windows.
+
+Only the systems specifically listed in the signed scope statement may be tested.
+
+### 2.2 Authorisation letter
+
+The authorisation letter must be signed by an authorised Dhanvantri representative who has the legal authority to approve the assessment.
+
+It should mention:
+- The name of the testing organisation.
+- The purpose of the security assessment.
+- The approved systems and IP ranges.
+- The start and end dates.
+- Permitted testing activities.
+- Emergency contact information.
+- The authorised signatory's name, designation and signature.
+
+### 2.3 Rules of Engagement (RoE)
+
+The RoE explains how the security test must be performed. It defines permitted methods, prohibited actions, testing windows, rate limits and emergency procedures.
+
+### 2.4 Non-Disclosure Agreement (NDA)
+
+The NDA protects confidential company information and patient-related information that may be seen during the assessment. The testing firm must not disclose or misuse confidential information.
+
+### 2.5 Emergency contact list
+
+The firm and Dhanvantri must exchange emergency contact details before testing. The list should include the project manager, security contact, system administrator and emergency decision-maker.
+
+## 3. Scope definition
+
+The following IP ranges are examples supplied in the assignment's scope-checker exercise. They demonstrate how an approved scope can be represented in software. They are not actual Dhanvantri production addresses and do not provide authority to test real systems.
+
+**Illustrative in-scope networks:**
+- 172.16.0.0/24
+- 10.10.5.0/25
+
+**Illustrative excluded network:**
+- 172.16.0.128/26 – production analyser network; never touch.
+
+**Domain scope:**
+
+The actual approved domain names and subdomains must be written into the signed scope document before testing. No real Dhanvantri domain has been assumed in this academic draft.
+
+### Excluded systems
+
+The following systems must be excluded unless their owners provide separate written permission:
+
+1. Medical analysers and their production network.
+2. Third-party cloud infrastructure.
+3. Other customers or tenants hosted on shared infrastructure.
+4. Franchise partner portals.
+5. SMS gateway infrastructure owned by another provider.
+6. Patient devices and personal systems.
+
+These exclusions protect patient safety, third-party rights and service availability.
+
+## 4. Testing windows and permitted techniques
+
+Testing should take place only during the dates and times approved in writing by Dhanvantri.
+
+### Permitted activities
+
+Subject to the signed scope and RoE:
+- Reviewing approved security configurations.
+- Testing approved lab or staging applications.
+- Checking access controls using authorised test accounts.
+- Performing non-destructive vulnerability checks.
+- Recording sanitised evidence of findings.
+- Reporting vulnerabilities to the designated security contact.
+
+### Prohibited activities
+
+- Denial-of-service or stress testing.
+- Social engineering or phishing of patients.
+- Accessing or copying real patient reports unnecessarily.
+- Changing or deleting production information.
+- Installing malware or backdoors.
+- Testing medical analysers without separate approval.
+- Testing third-party systems without their permission.
+- Continuing testing after permission expires or is withdrawn.
+
+### Rate limits
+
+The RoE must define safe request rates and connection limits for each approved target. Testing must be slowed or stopped if system performance is affected.
+
+The actual numerical limits must be agreed with Dhanvantri's technical team before testing. No rate limit should be invented or assumed.
+
+## 5. Stop-work rule
+
+The tester must immediately stop the affected activity if:
+- A system becomes unstable.
+- Patient information is unexpectedly exposed.
+- Medical services may be affected.
+- Testing reaches an excluded system.
+- An unauthorised third-party resource is discovered.
+- The client or authorised contact withdraws permission.
+- An emergency or suspected security incident is detected.
+
+The tester must record the time, affected system and reason for stopping. The project manager and Dhanvantri's emergency contact must be informed. Testing may restart only after written approval.
+
+## 6. Third-party permission
+
+Dhanvantri cannot automatically grant permission to test systems owned by another organisation.
+
+For example:
+- The cloud provider must approve testing of its infrastructure when required by its terms and ownership.
+- The SMS gateway provider must approve testing of its own systems.
+- A franchise partner must separately authorise testing of its portal.
+- Other tenants on shared cloud infrastructure must never be accessed.
+
+The relevant system owner or authorised representative must sign the required permission before testing begins.
+
+## 7. Draft authorisation letter
+
+**To:** Security Testing Team
+
+**From:** Dhanvantri Diagnostics Pvt. Ltd.
+
+**Subject:** Draft Authorisation for an Ethical Hacking Assessment
+
+Dhanvantri Diagnostics Pvt. Ltd. proposes to authorise the named security testing organisation to perform a controlled security assessment of only the systems listed in the final signed scope statement.
+
+The assessment must follow the approved Rules of Engagement, testing schedule, permitted techniques and rate limits.
+
+The testing organisation must:
+1. Protect confidential information and patient privacy.
+2. Avoid unnecessary access to or copying of patient data.
+3. Avoid all excluded systems and third-party resources.
+4. Stop work immediately when a stop-work condition occurs.
+5. Report security findings to the designated contact.
+6. Securely destroy or return test evidence according to the agreed retention procedure.
+
+This draft does not grant permission to begin testing. It becomes effective only after completion and signature by an authorised company representative and the testing organisation.
+
+**For Dhanvantri Diagnostics Pvt. Ltd.**
+
+Name: ______________________
+
+Designation: ______________________
+
+Signature: ______________________
+
+Date: ______________________
+
+**For the Security Testing Organisation**
+
+Name: ______________________
+
+Designation: ______________________
+
+Signature: ______________________
+
+Date: ______________________
+
+## 8. Alternative approach: manual scope list versus coded scope checker
+
+A manual scope list allows a tester to read approved IP ranges from a document and check each target before testing.
+
+A coded scope checker uses a Python program to compare an IP address with the approved and excluded networks.
+
+| Comparison | Manual scope list | Coded scope checker |
+|---|---|---|
+| Chance of out-of-scope testing | Higher if a tester makes a reading mistake | Lower when the code and scope are correct |
+| Effort for 500 ranges | Time-consuming | Faster and repeatable |
+| Evidence | Depends on manual records | Can record repeatable program output |
+| Accuracy | Depends on the tester | Depends on correct code and updated scope |
+| Maintenance | Easy for a small list | Better for large lists, but needs maintenance |
+
+**My recommendation:** Use a coded scope checker together with the signed scope document. The program helps prevent mistakes, but it does not replace written authorisation or human review.
+
+## 9. Conclusion
+
+Written authorisation and Rules of Engagement are essential before an ethical hacking assessment. They protect the organisation, patients, third parties and testing team.
+
+For Dhanvantri, the assessment must have clearly defined IP ranges and domains, excluded systems, testing windows, safe techniques, rate limits and emergency contacts. Third-party systems must receive separate permission from their owners.
+
+The scope checker provides an additional technical control to help the tester remain within the approved range. Testing must never begin until the required documents have been signed.
+
+## 10. References
+
+1. ITA1414 – Ethical Hacking – Assignment 1 (CO1), Task 4.
+2. Python documentation – ipaddress module: https://docs.python.org/3/library/ipaddress.html
+
+**Note:** This is an academic draft. The authorisation letter is not valid permission until it is reviewed and signed by the relevant system owners.
